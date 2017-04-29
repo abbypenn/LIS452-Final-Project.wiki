@@ -79,7 +79,7 @@ So far, Flask is easier to install and use than Django.
 
 # WEBSITE DESCRIPTION
 
-The website that I will develop using either Django or Flask will be a reference site for Regex learners. It’s unlikely that I’ll be able to put together a complete set of contents, but I’ll work toward creating the basic functionality. The site will have explanations of each Regex command, examples showing how commands and their parameters are used, sample code with text showing what characters are selected for a given query, and explanations of common error messages. 
+The website that I will develop using either Django or Flask will be a reference site for Regex in Python learners. It’s unlikely that I’ll be able to put together a complete set of contents, but I’ll work toward creating the basic functionality. The site will have explanations of each Regex command, examples showing how commands and their parameters are used, sample code with text showing what characters are selected for a given query, and explanations of common error messages. 
 
 
 # Annotated Bibliography
