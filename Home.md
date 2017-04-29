@@ -70,14 +70,14 @@ Due to the simplicity of developing Flask code, it is a suitable tool for startu
 * Easy-to-use, flexible application configuration management
 (Copperwaite, Leifer)
 
-**Flask: Suitable Applications **
+## **Flask: Suitable Applications **
 
 Will provide types of websites and functionality that Flask is best suited for. 
 Flask: Accessibility to New Users
 DuPlain explains that Flask provides “clear, simple interfaces packed with useful documentation.” While maintaining that Flask is fun to develop code with, it call also be challenging when working on large applications (DuPlain). 
 So far, Flask is easier to install and use than Django. 
 
-## **WEBSITE DESCRIPTION**
+# **WEBSITE DESCRIPTION**
 
 	The website that I will develop using either Django or Flask will be a reference site for Regex learners. It’s unlikely that I’ll be able to put together a complete set of contents, but I’ll work toward creating the basic functionality. The site will have explanations of each Regex command, examples showing how commands and their parameters are used, sample code with text showing what characters are selected for a given query, and explanations of common error messages. 
 
